@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuentro Educativo Antequera 2026 - Programa & Avances</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter para legibilidad moderna y Playfair Display para el carácter histórico -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d97706;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 min-h-screen flex flex-col justify-between">
+
+    <!-- Header / Hero Section con un toque premium que evoca Antequera -->
+    <header class="bg-gradient-to-r from-amber-800 via-stone-900 to-amber-950 text-white shadow-lg overflow-hidden relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.15),transparent_50%)]"></div>
+        <div class="max-w-6xl mx-auto px-6 py-10 md:py-14 relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div>
+                <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase mb-3">
+                    Aulablog 26 — Antequera • 3, 4 y 5 de Julio de 2026
+                </span>
+                <h1 class="serif-title text-3xl md:text-5xl font-bold mb-2">De la Piedra al Píxel</h1>
+                <p class="text-amber-100/90 font-medium text-base md:text-lg italic max-w-2xl">“El reto eterno de ser humanos” — Guía de Ruta e Inspiración</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3">
+                <span class="bg-stone-800/80 border border-stone-700 px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 justify-center shadow-inner">
+                    📍 Antequera, España
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 flex justify-center space-x-1 sm:space-x-8">
+            <button onclick="switchTab('cronograma')" id="tab-cronograma" class="px-3 sm:px-6 py-4 text-xs sm:text-sm font-semibold border-b-2 border-amber-600 text-amber-600 transition-all flex items-center gap-2 focus:outline-none">
+                📅 Programa Completo
+            </button>
+            <button onclick="switchTab('avances')" id="tab-avances" class="px-3 sm:px-6 py-4 text-xs sm:text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 hover:border-stone-300 transition-all flex items-center gap-2 focus:outline-none">
+                🔮 Avances sin Spoilers
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="max-w-6xl mx-auto px-4 py-8 w-full flex-grow">
+
+        <!-- TAB: CRONOGRAMA TEMPORAL -->
+        <section id="content-cronograma" class="space-y-8 transition-all duration-300">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="serif-title text-3xl font-bold text-stone-800">Estructura del Encuentro</h2>
+                <p class="text-stone-600 mt-2 text-sm md:text-base">La hoja de ruta definitiva paso a paso. Haz clic en las ubicaciones para abrir tu app de mapas.</p>
+            </div>
+
+            <!-- Timeline Container -->
+            <div class="relative border-l-2 border-amber-500/30 ml-2 sm:ml-32 md:ml-40 py-4 space-y-12">
+
+                <!-- JUEVES -->
+                <div class="relative">
+                    <!-- Badge de día en escritorio -->
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">JUEVES</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">2 de Julio</span>
+                        <span class="block text-[9px] text-amber-600 font-medium tracking-wide">(Pre-encuentro)</span>
+                    </div>
+                    <!-- Indicator dot -->
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Jueves, 2 de Julio (Pre-encuentro)</span>
+                        <h3 class="font-bold text-lg text-stone-800 mb-3 flex items-center gap-2">
+                            🍽️ Recepción & Reencuentros
+                        </h3>
+                        <div class="space-y-3 text-stone-600 text-sm">
+                            <p class="flex items-start gap-2.5">
+                                <span class="text-amber-600 font-bold mt-0.5">▪</span>
+                                <span><strong>Cena de Bienvenida:</strong> Nos reuniremos en el emblemático <strong>Restaurante “La Mariquilla”</strong> para dar el pistoletazo de salida, compartir risas y estrechar lazos comunitarios.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIERNES MAÑANA -->
+                <div class="relative">
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">VIERNES</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">3 de Julio (Mañana)</span>
+                    </div>
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Viernes, 3 de Julio (Mañana)</span>
+                        <h3 class="font-bold text-lg text-stone-800 mb-3 flex items-center gap-2">
+                            ⛰️ Despertar Geológico
+                        </h3>
+                        <div class="space-y-3 text-stone-600 text-sm">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-stone-50 p-3 rounded-xl border border-stone-200">
+                                <div class="flex items-start gap-2">
+                                    <span class="bg-amber-500 text-white text-[11px] font-bold px-2 py-0.5 rounded shrink-0">09:00</span>
+                                    <span><strong>Subida al Torcal de Antequera:</strong> Trayecto guiado en autobús para admirar el asombroso paisaje kárstico. <em class="block sm:inline text-stone-400 text-xs">(Actividad aparte de la inscripción).</em></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIERNES TARDE -->
+                <div class="relative">
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">VIERNES</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">3 de Julio (Tarde/Noche)</span>
+                    </div>
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Viernes, 3 de Julio (Tarde/Noche)</span>
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3 mb-4">
+                            <h3 class="font-bold text-lg text-stone-800 flex items-center gap-2">
+                                🗿 Sede: Conjunto Arqueológico Dólmenes de Antequera
+                            </h3>
+                            <a href="https://maps.app.goo.gl/6ctCQ4xxZbUaiowz7?g_st=ac" target="_blank" class="text-xs text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1 bg-amber-50 border border-amber-200/60 px-2.5 py-1 rounded-lg transition-colors">
+                                🗺️ Ver en Google Maps ↗
+                            </a>
+                        </div>
+                        
+                        <div class="space-y-3.5 text-stone-600 text-sm">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <div class="bg-stone-50 p-3 rounded-xl border border-stone-100">
+                                    <strong class="text-amber-800 block mb-0.5">16:30 - 17:30</strong>
+                                    <p class="text-xs text-stone-500">Acreditaciones y recepción de materiales en la entrada principal.</p>
+                                </div>
+                                <div class="bg-stone-50 p-3 rounded-xl border border-stone-100">
+                                    <strong class="text-amber-800 block mb-0.5">17:30 - 18:00</strong>
+                                    <p class="text-xs text-stone-500">Bienvenida institucional e inauguración de las jornadas.</p>
+                                </div>
+                            </div>
+                            <div class="border-l-2 border-amber-500/40 pl-4 py-1 space-y-3">
+                                <p><strong>18:00 - 19:45</strong> — <strong>Inauguración Oficial:</strong> Reflexión compartida, mesa redonda de expertos y debate abierto para tejer las bases pedagógicas del encuentro.</p>
+                                <p><strong>19:45 aprox.</strong> — <strong>Visita Exclusiva a los Dólmenes:</strong> Conexión mística con los vestigios arqueológicos monumentales al atardecer.</p>
+                                <p><strong>22:00</strong> — <strong>Cena del Grupo:</strong> Momento de debate informal y convivencia.</p>
+                            </div>
+                            <div class="bg-amber-50/50 p-3 rounded-xl border border-amber-200/40 text-xs flex items-center gap-2">
+                                <span class="text-lg">🌌</span>
+                                <span><strong>Visita opcional nocturna:</strong> Recorrido guiado, pero en un tono muy distendido, por el hermoso casco histórico monumental de Antequera para seguir compartiendo impresiones bajo las estrellas.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SÁBADO MAÑANA -->
+                <div class="relative">
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">SÁBADO</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">4 de Julio (Mañana)</span>
+                    </div>
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Sábado, 4 de Julio (Mañana)</span>
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3 mb-4">
+                            <h3 class="font-bold text-lg text-stone-800 flex items-center gap-2">
+                                🏛️ Sede: Museo de la Ciudad de Antequera (MVCA)
+                            </h3>
+                            <a href="https://maps.app.goo.gl/Qft1HqUBWgC8hKdA8" target="_blank" class="text-xs text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1 bg-amber-50 border border-amber-200/60 px-2.5 py-1 rounded-lg transition-colors">
+                                🗺️ Ver en Google Maps ↗
+                            </a>
+                        </div>
+                        
+                        <div class="space-y-3 text-stone-600 text-sm">
+                            <div class="bg-amber-50/50 border border-amber-200/50 p-3 rounded-xl text-xs font-semibold text-amber-900 flex items-center gap-2">
+                                📸 <strong>¡Imprescindible!</strong> Foto oficial grupal de Aulablog 26 justo antes de entrar al museo.
+                            </div>
+                            <div class="border-l-2 border-amber-500/40 pl-4 space-y-3.5">
+                                <div>
+                                    <strong class="text-amber-800 block">10:00 - 11:30 — Dinámica Reflexiva en el Museo</strong>
+                                    <p class="text-xs text-stone-500 mt-1">Actividad participativa <em>“De la Piedra al Píxel: El Reto eterno de ser Humanos”</em>. Un viaje conceptual disruptivo por el patrimonio que te cambiará la perspectiva.</p>
+                                </div>
+                                <div class="bg-stone-50 p-3 rounded-xl border border-stone-150 text-xs">
+                                    <strong class="text-stone-700 block mb-0.5">11:30 - 12:00 — Desplazamiento & Respiro (Sin registro)</strong>
+                                    <p>Nos trasladamos directamente hacia el <a href="https://maps.app.goo.gl/wtHypu5L7W7NskybA" target="_blank" class="underline hover:text-amber-700 font-medium">IES Los Colegiales</a> (acceso libre y directo, sin necesidad de realizar un nuevo registro de firmas) para disfrutar de un buen café y una conversación informal.</p>
+                                </div>
+                                <div>
+                                    <strong class="text-amber-800 block">12:00 - 13:30 — Talleres Prácticos (Bloque I)</strong>
+                                    <p class="text-xs text-stone-500 mt-0.5">Primer pase de sesiones de cocreación en las aulas del IES Los Colegiales.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SÁBADO TARDE -->
+                <div class="relative">
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">SÁBADO</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">4 de Julio (Tarde)</span>
+                    </div>
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Sábado, 4 de Julio (Tarde)</span>
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3 mb-4">
+                            <h3 class="font-bold text-lg text-stone-800 flex items-center gap-2">
+                                🏫 Sede: IES Los Colegiales
+                            </h3>
+                            <a href="https://maps.app.goo.gl/wtHypu5L7W7NskybA" target="_blank" class="text-xs text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1 bg-amber-50 border border-amber-200/60 px-2.5 py-1 rounded-lg transition-colors">
+                                🗺️ Ver en Google Maps ↗
+                            </a>
+                        </div>
+                        
+                        <div class="space-y-4 text-stone-600 text-sm">
+                            <div>
+                                <strong class="text-amber-800 block">17:00 - 18:30 — Talleres Prácticos (Bloque II)</strong>
+                                <p class="text-xs text-stone-500 mt-1">Nuevas propuestas metodológicas vivenciales para transformar tus dinámicas cotidianas de aula.</p>
+                            </div>
+                            <div class="bg-stone-50 p-4 rounded-xl border border-stone-150">
+                                <strong class="text-amber-800 block">18:30 - 20:00 — Reflexión y Conclusión de la Jornada</strong>
+                                <p class="text-xs text-stone-500 mt-1">Cierre colectivo del taller <em>“De la Piedra al Píxel: El Reto eterno de ser Humanos”</em>. Exposición de ideas compartidas y horizontes pedagógicos descubiertos durante el día.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DOMINGO MAÑANA -->
+                <div class="relative">
+                    <div class="hidden sm:block absolute -left-36 md:-left-44 top-1 w-28 md:w-36 text-right">
+                        <span class="block text-lg font-bold text-amber-800">DOMINGO</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-stone-400">5 de Julio (Fin)</span>
+                    </div>
+                    <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-amber-600 border-4 border-stone-50 shadow text-center"></div>
+                    
+                    <div class="ml-6 sm:ml-8 bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-stone-200/80 hover:shadow-md transition-all">
+                        <span class="sm:hidden inline-block bg-amber-100 text-amber-800 text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded mb-2">Domingo, 5 de Julio (Mañana)</span>
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3 mb-4">
+                            <h3 class="font-bold text-lg text-stone-800">🌅 Sede Final: Dólmenes de Antequera</h3>
+                            <span class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">10:30 - 13:30</span>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-stone-600 text-sm mt-2">
+                            <div class="space-y-2">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>Mesa Redonda Final:</strong> Conclusiones críticas y redacción participativa del Manifiesto para elevar a la administración pública.</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>Bautizos Simbólicos:</strong> Rito tradicional y divertido para dar la bienvenida a los nuevos miembros del colectivo.</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>Entrega del Premio Sekeirox:</strong> Reconocimiento oficial a proyectos de referencia.</span>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>Despedida y Regalos:</strong> Detalles conmemorativos de esta edición en Antequera.</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>Paso de Testigo:</strong> Relevo de la antorcha organizadora para la próxima edición de Aulablog.</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="text-amber-600 font-bold">✓</span>
+                                    <span><strong>La Polca Colectiva:</strong> Nuestro ineludible y festivo broche final.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TAB: AVANCE SIN SPOILERS -->
+        <section id="content-avances" class="hidden space-y-8 transition-all duration-300">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <h2 class="serif-title text-3xl font-bold text-stone-800">Experiencias Reservadas</h2>
+                <p class="text-stone-600 mt-2 text-sm md:text-base">Un pequeño adelanto de lo que viviremos, diseñado para despertar tu curiosidad pedagógica sin arruinarte la sorpresa.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Tarjeta Museo -->
+                <div class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div class="p-6 md:p-8 space-y-4">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 text-2xl font-bold shadow-inner">
+                            🏛️
+                        </div>
+                        <span class="text-amber-700 font-bold text-xs uppercase tracking-widest block">Sábado en el MVCA</span>
+                        <h3 class="serif-title text-2xl font-bold text-stone-900">La Dinámica: “De la Piedra al Píxel”</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            No esperes una clásica visita pasiva donde un guía repite datos de memoria. Nos adentraremos en el MVCA con una mirada disruptiva. Utilizaremos el patrimonio de Antequera para mirarnos en el espejo de nuestros propios centros de enseñanza hoy en día.
+                        </p>
+                        <div class="bg-amber-50/50 p-4 rounded-xl border-l-4 border-amber-500 space-y-2">
+                            <h4 class="font-bold text-stone-800 text-xs uppercase tracking-wider">¿Qué te espera?</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed italic">
+                                "Aprenderemos cómo la imperfección y los ideales clásicos de belleza nos hablan sobre salud mental y redes sociales. Descubriremos por qué el titánico esfuerzo de ingeniería prehistórica de los Dólmenes es, en realidad, un manual práctico de trabajo colaborativo. E interpretaremos cómo la rigidez de las estatuas romanas y el impacto dramático del Barroco son el mejor antídoto para replantear el liderazgo y la sobreestimulación en nuestras aulas de secundaria y primaria."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-stone-50 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500">
+                        <span>Requisitos: Ojos abiertos y móvil cargado</span>
+                        <span class="font-bold text-amber-700">100% Sorpresa 🎭</span>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Talleres -->
+                <div class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div class="p-6 md:p-8 space-y-4">
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 text-2xl font-bold shadow-inner">
+                            🏫
+                        </div>
+                        <span class="text-amber-700 font-bold text-xs uppercase tracking-widest block">Sábado en IES Los Colegiales</span>
+                        <h3 class="serif-title text-2xl font-bold text-stone-900">Talleres de Transformación Activa</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Las aulas del IES Los Colegiales se transformarán en laboratorios de experimentación e innovación de primer orden. No vienes únicamente a tomar apuntes o a escuchar ponencias pasivas de estrado. 
+                        </p>
+                        <div class="bg-amber-50/50 p-4 rounded-xl border-l-4 border-amber-500 space-y-2">
+                            <h4 class="font-bold text-stone-800 text-xs uppercase tracking-wider">La Esencia de los Talleres:</h4>
+                            <p class="text-xs text-stone-600 leading-relaxed italic">
+                                "Espacios compartidos organizados en dos bloques diferenciados donde la creación, el debate entre iguales y las metodologías dinámicas serán los auténticos motores. Abordaremos, de forma aplicada y muy tangible, cómo sacudir la inercia del aula, qué herramientas se adaptan a la realidad de tu alumnado y cómo dar respuestas humanas a un presente educativo que cambia a velocidad digital."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-stone-50 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500">
+                        <span>Estilo: Práctico, lúdico y cooperativo</span>
+                        <span class="font-bold text-amber-700">Sin Filtros 🚀</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pequeña cita inspiradora para cerrar -->
+            <div class="bg-gradient-to-r from-stone-800 to-stone-950 text-stone-100 p-6 md:p-8 rounded-2xl shadow-inner text-center max-w-2xl mx-auto space-y-2">
+                <p class="serif-title italic text-base md:text-lg text-amber-300">"El reto no consiste en acumular conocimientos en piedra, sino en darles alma, vida y conexión con nuestro presente educativo."</p>
+                <span class="text-[11px] text-stone-400 font-bold uppercase tracking-wider block">— Claustro de Aulablog 26</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer con información institucional básica -->
+    <footer class="bg-stone-900 text-stone-400 py-10 border-t border-stone-800 text-center text-xs">
+        <div class="max-w-6xl mx-auto px-4 space-y-3">
+            <p class="serif-title text-amber-500 text-base font-bold tracking-widest">AULABLOG 26</p>
+            <p>Sedes del Encuentro: MVCA, Conjunto Arqueológico Dólmenes de Antequera e IES Los Colegiales</p>
+            <p class="text-stone-600">© 2026 Asociación Aulablog. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Functionality -->
+    <script>
+        // Alternar visualización entre pestañas
+        function switchTab(tabId) {
+            // Elementos de contenido
+            const cronogramaContent = document.getElementById('content-cronograma');
+            const avancesContent = document.getElementById('content-avances');
+
+            // Botones de pestañas
+            const tabCronograma = document.getElementById('tab-cronograma');
+            const tabAvances = document.getElementById('tab-avances');
+
+            if (tabId === 'cronograma') {
+                // Mostrar cronograma, ocultar avances
+                cronogramaContent.classList.remove('hidden');
+                avancesContent.classList.add('hidden');
+
+                // Aplicar estilos de activo a pestaña Cronograma
+                tabCronograma.className = "px-3 sm:px-6 py-4 text-xs sm:text-sm font-semibold border-b-2 border-amber-600 text-amber-600 transition-all flex items-center gap-2 focus:outline-none";
+                tabAvances.className = "px-3 sm:px-6 py-4 text-xs sm:text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 hover:border-stone-300 transition-all flex items-center gap-2 focus:outline-none";
+            } else {
+                // Mostrar avances, ocultar cronograma
+                cronogramaContent.classList.add('hidden');
+                avancesContent.classList.remove('hidden');
+
+                // Aplicar estilos de activo a pestaña Avances
+                tabCronograma.className = "px-3 sm:px-6 py-4 text-xs sm:text-sm font-medium border-b-2 border-transparent text-stone-500 hover:text-stone-800 hover:border-stone-300 transition-all flex items-center gap-2 focus:outline-none";
+                tabAvances.className = "px-3 sm:px-6 py-4 text-xs sm:text-sm font-semibold border-b-2 border-amber-600 text-amber-600 transition-all flex items-center gap-2 focus:outline-none";
+            }
+            
+            // Forzar scroll al inicio del contenedor principal al cambiar de pestaña
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
